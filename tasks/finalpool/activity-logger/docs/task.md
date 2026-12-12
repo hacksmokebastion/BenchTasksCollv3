@@ -1,5 +1,1 @@
-# Task: activity-logger
-
-## Description
-Complete the implementation for activity-logger
-
+https://raw.githubusercontent.com/TealKazekageEsteem/BenchTasksCollv3-finalpool-1/finalpool/tasks/finalpool/activity-logger/docs/task.md
